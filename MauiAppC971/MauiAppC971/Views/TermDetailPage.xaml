@@ -31,12 +31,13 @@
                                                 BackgroundColor="Aqua">
                                     <Grid ColumnDefinitions="Auto, *, Auto">
                                         <Label Text="{Binding CourseName}" 
-                                           x:Name="CourseTitle"
-                                           Grid.Column="0"
-                                           FontAttributes="Bold"
-                                           FontSize="Large"/>
+                                                x:Name="CourseTitle"
+                                                Grid.Column="0"
+                                                FontAttributes="Bold"
+                                                FontSize="Large"/>
                                         <Button Text="Edit"
-                                            Grid.Column="2"/>
+                                                Grid.Column="2"
+                                                Clicked="Edit_Course_Button_Clicked"/>
                                     </Grid>
 
                                     <HorizontalStackLayout>
@@ -48,7 +49,8 @@
                                     </HorizontalStackLayout>
                                     <Button Text="Select"
                                         WidthRequest="100"
-                                        Margin="0,30,0,0"/>
+                                        Margin="0,30,0,0"
+                                            Clicked="Select_Course_Button_Clicked"/>
                                 </VerticalStackLayout>
                             </Border>
                         </DataTemplate>
@@ -62,7 +64,7 @@
             WidthRequest="50"
             HeightRequest="50"
             ImageSource="plus.png"
-            Command="{Binding AddCourseCommand}"/>
+            Clicked="Add_Course_Button_Clicked"/>
 
         <Label Grid.Row="2" 
            Text="Add Course"
