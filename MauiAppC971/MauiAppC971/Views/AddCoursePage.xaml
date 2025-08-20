@@ -1,0 +1,185 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<ContentPage xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             x:Class="MauiAppC971.Views.AddCoursePage"
+             Title="AddCoursePage">
+    <ScrollView>
+        <VerticalStackLayout Spacing="10" Margin="20">
+            <Frame>
+                <Grid>
+                    <Grid.RowDefinitions>
+                        <RowDefinition Height="Auto"/>
+                        <RowDefinition Height="Auto"/>
+                        <RowDefinition Height="Auto"/>
+                        <RowDefinition Height="Auto"/>
+                    </Grid.RowDefinitions>
+                    <Grid.ColumnDefinitions>
+                        <ColumnDefinition Width="Auto"/>
+                        <ColumnDefinition Width="*"/>
+                        <ColumnDefinition Width="Auto"/>
+                    </Grid.ColumnDefinitions>
+
+                    <Label Grid.Row="0"
+                        Grid.Column="0"
+                        Text="Name"/>
+                    <Entry Grid.Column="1"
+                        Grid.ColumnSpan="2"
+                        Grid.Row="0"
+                        Placeholder="Course Name"
+                       Text="{Binding CourseName}"/>
+                    <Label Grid.Row="1" 
+                        Grid.Column="0"
+                        Text="Start Date"/>
+                    <DatePicker Grid.Row="2"
+                            Grid.Column="0"
+                            Date="{Binding CourseStartDate}"/>
+                    <Label Grid.Row="1"
+                        Grid.Column="2"
+                        Text="EndDate"/>
+                    <DatePicker Grid.Row="2"
+                            Grid.Column="2"
+                            Date="{Binding CourseStartDate}"/>
+                    <Label Grid.Row="3"
+                        Grid.Column="0"
+                        Text="Status"/>
+                    <Picker Grid.Row="3"
+                        Grid.Column="1"
+                        ItemsSource="{Binding CourseStatuses}"
+                        SelectedItem="{Binding CourseStatus}"/>
+
+                    <!--I NEED TO SET THE PICKER-->
+                </Grid>
+            </Frame>
+
+            <Frame>
+                <Grid>
+                    <Grid.RowDefinitions>
+                        <RowDefinition Height="Auto"/>
+                        <RowDefinition Height="Auto"/>
+                        <RowDefinition Height="Auto"/>
+                    </Grid.RowDefinitions>
+                    <Grid.ColumnDefinitions>
+                        <ColumnDefinition Width="Auto"/>
+                        <ColumnDefinition Width="*"/>
+                        <ColumnDefinition Width="Auto"/>
+                    </Grid.ColumnDefinitions>
+                    <Label Grid.Row="0"
+                        Grid.Column="0"
+                        Text="Instructor"/>
+                    <Entry Grid.Row="0"
+                       Grid.Column="1"
+                        Grid.ColumnSpan="2"
+                        Placeholder="Instructors Name"
+                       Text="{Binding InstructorName}"/>
+                    <Label Grid.Row="1"
+                        Grid.Column="0"
+                        Text="Phone"/>
+                    <Entry Grid.Row="1"
+                        Grid.Column="1"
+                        Grid.ColumnSpan="2"
+                        Placeholder="Phone Number"
+                       Text="{Binding InstructorPhone}"/>
+                    <Label Grid.Row="2"
+                        Grid.Column="0"
+                        Text="Email"/>
+                    <Entry Grid.Row="2"
+                        Grid.Column="1"
+                        Grid.ColumnSpan="2"
+                        Placeholder="Email Address"
+                       Text="{Binding InstructorEmail}"/>
+                </Grid>
+            </Frame>
+
+            <Frame>
+                <Grid>
+                    <Grid.RowDefinitions>
+                        <RowDefinition Height="Auto"/>
+                        <RowDefinition Height="Auto"/>
+                        <RowDefinition Height="Auto"/>
+                    </Grid.RowDefinitions>
+                    <Grid.ColumnDefinitions>
+                        <ColumnDefinition Width="Auto"/>
+                        <ColumnDefinition Width="*"/>
+                        <ColumnDefinition Width="Auto"/>
+                    </Grid.ColumnDefinitions>
+                    <Label Grid.Row="0"
+                        Grid.Column="0"
+                        Text="Performance Assessment"/>
+                    <Entry Grid.Column="1"
+                        Grid.ColumnSpan="2"
+                        Grid.Row="0"
+                        Placeholder="Assessment Name"
+                       Text="{Binding PerformanceName}"/>
+                    <Label Grid.Row="1" 
+                        Grid.Column="0"
+                        Text="Start Date"/>
+                    <DatePicker Grid.Row="2"
+                            Grid.Column="0"
+                            Date="{Binding PerformanceStartDate}"/>
+                    <Label Grid.Row="1"
+                        Grid.Column="2"
+                        Text="EndDate"/>
+                    <DatePicker Grid.Row="2"
+                            Grid.Column="2"
+                            Date="{Binding PerformanceEndDate}"/>
+                </Grid>
+            </Frame>
+
+            <Frame>
+                <Grid>
+                    <Grid.RowDefinitions>
+                        <RowDefinition Height="Auto"/>
+                        <RowDefinition Height="Auto"/>
+                        <RowDefinition Height="Auto"/>
+                    </Grid.RowDefinitions>
+                    <Grid.ColumnDefinitions>
+                        <ColumnDefinition Width="Auto"/>
+                        <ColumnDefinition Width="*"/>
+                        <ColumnDefinition Width="Auto"/>
+                    </Grid.ColumnDefinitions>
+                    <Label Grid.Row="0"
+                        Grid.Column="0"
+                        Text="Objective Assessment"/>
+                    <Entry Grid.Column="1"
+                        Grid.ColumnSpan="2"
+                        Grid.Row="0"
+                        Placeholder="Assessment Name"
+                       Text="{Binding ObjectiveName}"/>
+                    <Label Grid.Row="1" 
+                        Grid.Column="0"
+                        Text="Start Date"/>
+                    <DatePicker Grid.Row="2"
+                            Grid.Column="0"
+                            Date="{Binding ObjectiveStartDate}"/>
+                    <Label Grid.Row="1"
+                        Grid.Column="2"
+                        Text="EndDate"/>
+                    <DatePicker Grid.Row="2"
+                            Grid.Column="2"
+                            Date="{Binding ObjectiveEndDate}"/>
+                </Grid>
+            </Frame>
+
+            <Frame>
+                <Grid>
+                    <Grid.RowDefinitions>
+                        <RowDefinition Height="Auto"/>
+                        <RowDefinition Height="Auto"/>
+                    </Grid.RowDefinitions>
+                    <Label Grid.Row="0"
+                   Text="Notes"/>
+                    <Editor Grid.Row="1"
+                        Placeholder="Notes here"
+                        HeightRequest="100"
+                        Text="{Binding Notes}"/>
+                </Grid>
+            </Frame>
+
+
+            <Button Text="Add"
+                    WidthRequest="100"
+                    Command="{Binding AddCourseCommand}"/>
+
+        </VerticalStackLayout>
+    </ScrollView>
+</ContentPage>

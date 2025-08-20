@@ -30,12 +30,6 @@ build_metadata.AdditionalFiles.ManifestResourceName = MauiAppC971.AppShell.xaml
 build_metadata.AdditionalFiles.TargetPath = AppShell.xaml
 build_metadata.AdditionalFiles.RelativePath = AppShell.xaml
 
-[C:/Users/netsp/source/repos/C971 Repository/MauiAppC971/MauiAppC971/MainPage.xaml]
-build_metadata.AdditionalFiles.GenKind = Xaml
-build_metadata.AdditionalFiles.ManifestResourceName = MauiAppC971.MainPage.xaml
-build_metadata.AdditionalFiles.TargetPath = MainPage.xaml
-build_metadata.AdditionalFiles.RelativePath = MainPage.xaml
-
 [C:/Users/netsp/source/repos/C971 Repository/MauiAppC971/MauiAppC971/Resources/Styles/Colors.xaml]
 build_metadata.AdditionalFiles.GenKind = Xaml
 build_metadata.AdditionalFiles.ManifestResourceName = MauiAppC971.Resources.Styles.Colors.xaml
@@ -47,3 +41,51 @@ build_metadata.AdditionalFiles.GenKind = Xaml
 build_metadata.AdditionalFiles.ManifestResourceName = MauiAppC971.Resources.Styles.Styles.xaml
 build_metadata.AdditionalFiles.TargetPath = Resources\Styles\Styles.xaml
 build_metadata.AdditionalFiles.RelativePath = Resources\Styles\Styles.xaml
+
+[C:/Users/netsp/source/repos/C971 Repository/MauiAppC971/MauiAppC971/Views/AddCoursePage.xaml]
+build_metadata.AdditionalFiles.GenKind = Xaml
+build_metadata.AdditionalFiles.ManifestResourceName = MauiAppC971.Views.AddCoursePage.xaml
+build_metadata.AdditionalFiles.TargetPath = Views\AddCoursePage.xaml
+build_metadata.AdditionalFiles.RelativePath = Views\AddCoursePage.xaml
+
+[C:/Users/netsp/source/repos/C971 Repository/MauiAppC971/MauiAppC971/Views/AddTermPage.xaml]
+build_metadata.AdditionalFiles.GenKind = Xaml
+build_metadata.AdditionalFiles.ManifestResourceName = MauiAppC971.Views.AddTermPage.xaml
+build_metadata.AdditionalFiles.TargetPath = Views\AddTermPage.xaml
+build_metadata.AdditionalFiles.RelativePath = Views\AddTermPage.xaml
+
+[C:/Users/netsp/source/repos/C971 Repository/MauiAppC971/MauiAppC971/Views/CourseDetailPage.xaml]
+build_metadata.AdditionalFiles.GenKind = Xaml
+build_metadata.AdditionalFiles.ManifestResourceName = MauiAppC971.Views.CourseDetailPage.xaml
+build_metadata.AdditionalFiles.TargetPath = Views\CourseDetailPage.xaml
+build_metadata.AdditionalFiles.RelativePath = Views\CourseDetailPage.xaml
+
+[C:/Users/netsp/source/repos/C971 Repository/MauiAppC971/MauiAppC971/Views/EditCoursePage.xaml]
+build_metadata.AdditionalFiles.GenKind = Xaml
+build_metadata.AdditionalFiles.ManifestResourceName = MauiAppC971.Views.EditCoursePage.xaml
+build_metadata.AdditionalFiles.TargetPath = Views\EditCoursePage.xaml
+build_metadata.AdditionalFiles.RelativePath = Views\EditCoursePage.xaml
+
+[C:/Users/netsp/source/repos/C971 Repository/MauiAppC971/MauiAppC971/Views/EditTermPage.xaml]
+build_metadata.AdditionalFiles.GenKind = Xaml
+build_metadata.AdditionalFiles.ManifestResourceName = MauiAppC971.Views.EditTermPage.xaml
+build_metadata.AdditionalFiles.TargetPath = Views\EditTermPage.xaml
+build_metadata.AdditionalFiles.RelativePath = Views\EditTermPage.xaml
+
+[C:/Users/netsp/source/repos/C971 Repository/MauiAppC971/MauiAppC971/Views/MainPage.xaml]
+build_metadata.AdditionalFiles.GenKind = Xaml
+build_metadata.AdditionalFiles.ManifestResourceName = MauiAppC971.Views.MainPage.xaml
+build_metadata.AdditionalFiles.TargetPath = Views\MainPage.xaml
+build_metadata.AdditionalFiles.RelativePath = Views\MainPage.xaml
+
+[C:/Users/netsp/source/repos/C971 Repository/MauiAppC971/MauiAppC971/Views/NotificationsPage.xaml]
+build_metadata.AdditionalFiles.GenKind = Xaml
+build_metadata.AdditionalFiles.ManifestResourceName = MauiAppC971.Views.NotificationsPage.xaml
+build_metadata.AdditionalFiles.TargetPath = Views\NotificationsPage.xaml
+build_metadata.AdditionalFiles.RelativePath = Views\NotificationsPage.xaml
+
+[C:/Users/netsp/source/repos/C971 Repository/MauiAppC971/MauiAppC971/Views/TermDetailPage.xaml]
+build_metadata.AdditionalFiles.GenKind = Xaml
+build_metadata.AdditionalFiles.ManifestResourceName = MauiAppC971.Views.TermDetailPage.xaml
+build_metadata.AdditionalFiles.TargetPath = Views\TermDetailPage.xaml
+build_metadata.AdditionalFiles.RelativePath = Views\TermDetailPage.xaml
