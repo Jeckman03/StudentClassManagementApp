@@ -162,10 +162,12 @@
             <HorizontalStackLayout HorizontalOptions="Center">
                 <Button Text="Save"
                     WidthRequest="100"
-                    Margin="0,0,10,0"/>
+                    Margin="0,0,10,0"
+                        Clicked="Save_Course_Button_Clicked"/>
                 <Button Text="Delete"
                     WidthRequest="100"
-                    Margin="10,0,0,0"/>
+                    Margin="10,0,0,0"
+                        Clicked="Delete_Course_Button_Clicked"/>
             </HorizontalStackLayout>
 
         </VerticalStackLayout>

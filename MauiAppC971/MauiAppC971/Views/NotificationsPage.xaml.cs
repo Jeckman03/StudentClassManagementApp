@@ -2,8 +2,10 @@ namespace MauiAppC971.Views;
 
 public partial class NotificationsPage : ContentPage
 {
-	public NotificationsPage()
-	{
-		InitializeComponent();
-	}
+    public NotificationsPage()
+    {
+        InitializeComponent();
+
+        this.BindingContext = this;
+    }
 }

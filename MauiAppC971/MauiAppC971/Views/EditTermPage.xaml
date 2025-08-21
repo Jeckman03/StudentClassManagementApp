@@ -2,70 +2,75 @@
 <ContentPage xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
              xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
              x:Class="MauiAppC971.Views.EditTermPage"
+             xmlns:Model="clr-namespace:C971.Models"
              Title="EditTermPage">
 
     <Grid RowDefinitions="Auto, *">
         <Border Grid.Row="0" 
-        StrokeThickness="0" 
-        BackgroundColor="LightGray" 
-        Margin="35"
-        Padding="0,0,0,40">
+                StrokeThickness="0" 
+                BackgroundColor="LightGray" 
+                Margin="35"
+                Padding="0,0,0,40">
+            
             <Border.StrokeShape>
                 <RoundRectangle CornerRadius="10"/>
             </Border.StrokeShape>
+            
             <VerticalStackLayout HorizontalOptions="Center">
 
-                <Label 
-            Text="Term Details"
-            VerticalOptions="Center" 
-            HorizontalOptions="Center"
-            Padding="20"
-            FontSize="Large"/>
+                <Label Text="Term Details"
+                        VerticalOptions="Center" 
+                        HorizontalOptions="Center"
+                        Padding="20"
+                        FontSize="Large"/>
 
                 <Grid RowDefinitions="*, *, *"
-              ColumnDefinitions="*, *">
+                        ColumnDefinitions="*, *">
 
                     <Label Grid.Row="0"
-                   Grid.Column="0"
-                   Text="Name"
-                   VerticalOptions="Center"/>
+                            Grid.Column="0"
+                            Text="Name"
+                            VerticalOptions="Center"/>
                     <Entry Grid.Row="0"
-                       Grid.Column="1"
-                       MaximumWidthRequest="300"
-                       Text="{Binding Term.Title, Mode=TwoWay}" />
+                           Grid.Column="1"
+                           MaximumWidthRequest="300"
+                           x:Name="TermName"
+                           Text="{Binding Term.Title}" />
 
                     <Label Grid.Row="1"
-                   Grid.Column="0"
-                   Text="Start Date"
-                   VerticalOptions="Center"/>
+                            Grid.Column="0"
+                            Text="Start Date"
+                            VerticalOptions="Center"/>
                     <DatePicker Grid.Row="1"
-                        Grid.Column="1"
-                        Date="{Binding Term.TermStartDate, Mode=TwoWay}"/>
+                                Grid.Column="1"
+                                x:Name="StartDate"
+                                Date="{Binding Term.TermStartDate}"/>
 
                     <Label Grid.Row="2"
-                   Grid.Column="0"
-                   Text="End Date"
-                   VerticalOptions="Center"/>
+                            Grid.Column="0"
+                            Text="End Date"
+                            VerticalOptions="Center"/>
                     <DatePicker Grid.Row="2"
-                        Grid.Column="1"
-                        Date="{Binding Term.TermEndDate, Mode=TwoWay}"/>
+                                Grid.Column="1"
+                                x:Name="EndDate"
+                                Date="{Binding Term.TermEndDate}"/>
                 </Grid>
             </VerticalStackLayout>
         </Border>
         <HorizontalStackLayout Grid.Row="1" HorizontalOptions="Center">
             <Button Text="Save"
-                Margin="10"
-                WidthRequest="100"
-                HeightRequest="50"
-                VerticalOptions="Start"
-                Command="{Binding SaveTermCommand}"/>
+                    Margin="10"
+                    WidthRequest="100"
+                    HeightRequest="50"
+                    VerticalOptions="Start"
+                    Clicked="Save_Term_Button_Clicked"/>
 
             <Button Text="Delete"
-                Margin="10"
-                WidthRequest="100"
-                HeightRequest="50"
-                VerticalOptions="Start"
-                Command="{Binding DeleteTermCommand}"/>
+                    Margin="10"
+                    WidthRequest="100"
+                    HeightRequest="50"
+                    VerticalOptions="Start"
+                    Clicked="Delete_Term_Button_Clicked"/>
 
 
         </HorizontalStackLayout>

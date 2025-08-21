@@ -19,7 +19,8 @@
             </Border.StrokeShape>
             <ScrollView Grid.Row="0">
                 <CollectionView ItemsSource="{Binding Terms}"
-                                BackgroundColor="LightGray">
+                                BackgroundColor="LightGray"
+                                x:Name="TermsCollectionView">
                     <CollectionView.ItemTemplate>
                         <DataTemplate>
                             <Border StrokeThickness="0" Padding="20,10,20,0">
@@ -40,7 +41,7 @@
                                                FontSize="Large"/>
                                         <Button Text="Edit"
                                                 Grid.Column="2"
-                                                Clicked="Add_Term_Button_Clicked"/>
+                                                Clicked="Edit_Term_Button_Clicked"/>
                                     </Grid>
                                     <HorizontalStackLayout>
                                         <Label Text="{Binding TermStartDate, StringFormat='{0:MM/dd/yyyy}'}"

@@ -26,28 +26,29 @@
                         Grid.ColumnSpan="2"
                         Grid.Row="0"
                         Placeholder="Course Name"
-                       Text="{Binding CourseName}"/>
+                           x:Name="CourseName"
+                       Text="{Binding Course.CourseName}"/>
                     <Label Grid.Row="1" 
                         Grid.Column="0"
                         Text="Start Date"/>
                     <DatePicker Grid.Row="2"
                             Grid.Column="0"
-                            Date="{Binding CourseStartDate}"/>
+                                x:Name="CourseStartDate"
+                            Date="{Binding Course.CourseStartDate}"/>
                     <Label Grid.Row="1"
                         Grid.Column="2"
                         Text="EndDate"/>
                     <DatePicker Grid.Row="2"
                             Grid.Column="2"
-                            Date="{Binding CourseStartDate}"/>
+                                x:Name="CourseEndDate"
+                            Date="{Binding Course.CourseStartDate}"/>
                     <Label Grid.Row="3"
-                        Grid.Column="0"
-                        Text="Status"/>
+                            Grid.Column="0"
+                            Text="Status"/>
                     <Picker Grid.Row="3"
-                        Grid.Column="1"
-                        ItemsSource="{Binding CourseStatuses}"
-                        SelectedItem="{Binding CourseStatus}"/>
+                            Grid.Column="1"
+                            x:Name="CourseStatusPicker"/>
 
-                    <!--I NEED TO SET THE PICKER-->
                 </Grid>
             </Frame>
 
@@ -70,7 +71,8 @@
                        Grid.Column="1"
                         Grid.ColumnSpan="2"
                         Placeholder="Instructors Name"
-                       Text="{Binding InstructorName}"/>
+                           x:Name="InstructorName"
+                       Text="{Binding Instructor.InstructorName}"/>
                     <Label Grid.Row="1"
                         Grid.Column="0"
                         Text="Phone"/>
@@ -78,7 +80,8 @@
                         Grid.Column="1"
                         Grid.ColumnSpan="2"
                         Placeholder="Phone Number"
-                       Text="{Binding InstructorPhone}"/>
+                           x:Name="InstructorPhone"
+                       Text="{Binding Instructor.InstructorPhone}"/>
                     <Label Grid.Row="2"
                         Grid.Column="0"
                         Text="Email"/>
@@ -86,7 +89,8 @@
                         Grid.Column="1"
                         Grid.ColumnSpan="2"
                         Placeholder="Email Address"
-                       Text="{Binding InstructorEmail}"/>
+                           x:Name="InstructorEmail"
+                       Text="{Binding Instructor.InstructorEmail}"/>
                 </Grid>
             </Frame>
 
@@ -109,19 +113,22 @@
                         Grid.ColumnSpan="2"
                         Grid.Row="0"
                         Placeholder="Assessment Name"
-                       Text="{Binding PerformanceName}"/>
+                           x:Name="PerformanceName"
+                       Text="{Binding Assessment.PerformanceName}"/>
                     <Label Grid.Row="1" 
                         Grid.Column="0"
                         Text="Start Date"/>
                     <DatePicker Grid.Row="2"
                             Grid.Column="0"
-                            Date="{Binding PerformanceStartDate}"/>
+                                x:Name="PerformanceStartDate"
+                            Date="{Binding Assessment.PerformanceStartDate}"/>
                     <Label Grid.Row="1"
-                        Grid.Column="2"
-                        Text="EndDate"/>
+                        Grid.Column="2"/>
+
                     <DatePicker Grid.Row="2"
-                            Grid.Column="2"
-                            Date="{Binding PerformanceEndDate}"/>
+                                Grid.Column="2"
+                                x:Name="PerformanceEndDate"
+                                Date="{Binding Assessment.PerformanceEndDate}"/>
                 </Grid>
             </Frame>
 
@@ -144,19 +151,22 @@
                         Grid.ColumnSpan="2"
                         Grid.Row="0"
                         Placeholder="Assessment Name"
-                       Text="{Binding ObjectiveName}"/>
+                           x:Name="ObjectiveName"
+                       Text="{Binding ObjectiveAsses.ObjectiveName}"/>
                     <Label Grid.Row="1" 
                         Grid.Column="0"
                         Text="Start Date"/>
                     <DatePicker Grid.Row="2"
-                            Grid.Column="0"
-                            Date="{Binding ObjectiveStartDate}"/>
+                                Grid.Column="0"
+                                x:Name="ObjectiveStartDate"
+                                Date="{Binding ObjectiveAsses.ObjectiveStartDate}"/>
                     <Label Grid.Row="1"
-                        Grid.Column="2"
-                        Text="EndDate"/>
-                    <DatePicker Grid.Row="2"
                             Grid.Column="2"
-                            Date="{Binding ObjectiveEndDate}"/>
+                            Text="EndDate"/>
+                    <DatePicker Grid.Row="2"
+                                Grid.Column="2"
+                                x:Name="ObjectiveEndDate"
+                                Date="{Binding ObjectiveAsses.ObjectiveEndDate}"/>
                 </Grid>
             </Frame>
 
@@ -169,16 +179,17 @@
                     <Label Grid.Row="0"
                    Text="Notes"/>
                     <Editor Grid.Row="1"
-                        Placeholder="Notes here"
-                        HeightRequest="100"
-                        Text="{Binding Notes}"/>
+                            Placeholder="Notes here"
+                            HeightRequest="100"
+                            x:Name="CourseNotes"
+                            Text="{Binding Course.Notes}"/>
                 </Grid>
             </Frame>
 
 
             <Button Text="Add"
                     WidthRequest="100"
-                    Command="{Binding AddCourseCommand}"/>
+                    Clicked="Add_Course_Button_Clicked"/>
 
         </VerticalStackLayout>
     </ScrollView>
