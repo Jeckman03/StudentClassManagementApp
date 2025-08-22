@@ -150,7 +150,17 @@ public partial class TermDetailPage : ContentPage
 
     private async void Select_Course_Button_Clicked(object sender, EventArgs e)
     {
-        await Navigation.PushAsync(new CourseDetailPage());
+        var button = (Button)sender;
+
+        var course = (CourseModel)button.BindingContext;
+
+        SelectedCourse = course;
+
+        await GetInstructor();
+        await GetObjective();
+        await GetPerformance();
+
+        await Navigation.PushAsync(new CourseDetailPage(SelectedCourse, SelectedInstructor, SelectedObjective, SelectedPerformance));
     }
 
 }
