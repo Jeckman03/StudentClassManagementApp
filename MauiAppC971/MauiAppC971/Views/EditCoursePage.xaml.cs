@@ -102,11 +102,6 @@ public partial class EditCoursePage : ContentPage
             await DisplayAlert("Error", "Please enter a course name.", "OK");
             return false;
         }
-        else if (CourseStartDate.Date < DateTime.Now)
-        {
-            await DisplayAlert("Error", "Please enter a valid start date.", "OK");
-            return false;
-        }
         else if (CourseStartDate.Date > CourseEndDate.Date)
         {
             await DisplayAlert("Error", "Start date cannot be after end date.", "OK");
@@ -142,7 +137,7 @@ public partial class EditCoursePage : ContentPage
             await DisplayAlert("Error", "Please enter an instructor name.", "OK");
             return false;
         }
-        else if (string.IsNullOrWhiteSpace(InstructorPhone.Text) || ValidatePhoneNumber(InstructorPhone.Text))
+        else if (!ValidatePhoneNumber(InstructorPhone.Text))
         {
             await DisplayAlert("Error", "Please enter a valid phone number.", "OK");
             return false;
@@ -173,11 +168,6 @@ public partial class EditCoursePage : ContentPage
             await DisplayAlert("Error", "Please enter a performance assessment name.", "OK");
             return false;
         }
-        else if (PerformanceStartDate.Date < DateTime.Now)
-        {
-            await DisplayAlert("Error", "Please enter a valid performance start date.", "OK");
-            return false;
-        }
         else if (PerformanceStartDate.Date > PerformanceEndDate.Date)
         {
             await DisplayAlert("Error", "Performance tart date cannot be after end date.", "OK");
@@ -204,11 +194,6 @@ public partial class EditCoursePage : ContentPage
             await DisplayAlert("Error", "Please enter a objective assessment name.", "OK");
             return false;
         }
-        else if (ObjectiveStartDate.Date < DateTime.Now)
-        {
-            await DisplayAlert("Error", "Please enter a valid objective start date.", "OK");
-            return false;
-        }
         else if (ObjectiveStartDate.Date > ObjectiveEndDate.Date)
         {
             await DisplayAlert("Error", "Objective start date cannot be after end date.", "OK");
@@ -229,8 +214,12 @@ public partial class EditCoursePage : ContentPage
 
     private bool ValidatePhoneNumber(string phoneNumber)
     {
-        // A simple regex for demonstration; consider a more robust one for production
-        string pattern = @"^\+?[0-9]{7,15}$";
-        return Regex.IsMatch(phoneNumber, pattern);
+        string phoneNum = phoneNumber.Trim();
+        string pattern = @"^\(?([0-9]{3})\)?[-. ]?([0-9]{3})[-. ]?([0-9]{4})$";
+
+        if (string.IsNullOrWhiteSpace(phoneNum))
+            return false;
+        else
+            return Regex.IsMatch(phoneNum, pattern);
     }
 }

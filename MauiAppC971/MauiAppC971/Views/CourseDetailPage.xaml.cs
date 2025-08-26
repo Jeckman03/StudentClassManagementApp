@@ -21,8 +21,17 @@ public partial class CourseDetailPage : ContentPage
         this.BindingContext = this;
     }
 
+    public async Task ShareNotes(string notes)
+    {
+        await Share.RequestAsync(new ShareTextRequest
+        {
+            Text = notes,
+            Title = "Share Course Notes"
+        });
+    }
+
     private async void Share_Button_Clicked(object sender, EventArgs e)
     {
-
+        await ShareNotes(Course.Notes);
     }
 }

@@ -2,11 +2,33 @@
 <ContentPage xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
              xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
              x:Class="MauiAppC971.Views.NotificationsPage"
-             Title="NotificationsPage">
+             Title="Notifications Page">
     <VerticalStackLayout>
-        <Label 
-            Text="Welcome to .NET MAUI!"
-            VerticalOptions="Center" 
-            HorizontalOptions="Center" />
+        <CollectionView ItemsSource="{Binding Courses}">
+            <CollectionView.ItemTemplate>
+                <DataTemplate>
+                    <Frame Margin="10" Padding="10" BorderColor="LightGray" CornerRadius="5">
+                        <StackLayout>
+                            <Label Text="{Binding CourseName}" 
+                                   FontAttributes="Bold" 
+                                   FontSize="Medium"/>
+                            <Label Text="{Binding Message}" 
+                                   FontSize="Small"/>
+                            <HorizontalStackLayout>
+                                <Label Text="{Binding CourseStartDate, StringFormat='{0:MM/dd/yyyy}'}" 
+                                       FontSize="Micro" 
+                                       HorizontalOptions="End"/>
+                                <Label Text=" - " 
+                                       FontSize="Micro" 
+                                       HorizontalTextAlignment="Center"/>
+                                <Label Text="{Binding CourseEndDate, StringFormat='{0:MM/dd/yyyy}'}" 
+                                       FontSize="Micro" 
+                                       HorizontalOptions="End"/>
+                            </HorizontalStackLayout>
+                        </StackLayout>
+                    </Frame>
+                </DataTemplate>
+            </CollectionView.ItemTemplate>
+        </CollectionView>
     </VerticalStackLayout>
 </ContentPage>

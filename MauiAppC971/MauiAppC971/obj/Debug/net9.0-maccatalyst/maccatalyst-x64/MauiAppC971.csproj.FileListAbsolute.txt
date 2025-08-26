@@ -308,3 +308,4 @@ C:\Users\netsp\source\repos\C971 Repository\MauiAppC971\MauiAppC971\obj\Debug\ne
 C:\Users\netsp\source\repos\C971 Repository\MauiAppC971\MauiAppC971\obj\Debug\net9.0-maccatalyst\maccatalyst-x64\MauiAppC971.pdb
 C:\Users\netsp\source\repos\C971 Repository\MauiAppC971\MauiAppC971\obj\Debug\net9.0-maccatalyst\maccatalyst-x64\MauiAppC971.genruntimeconfig.cache
 C:\Users\netsp\source\repos\C971 Repository\MauiAppC971\MauiAppC971\obj\Debug\net9.0-maccatalyst\maccatalyst-x64\ref\MauiAppC971.dll
+C:\Users\netsp\source\repos\C971 Repository\MauiAppC971\MauiAppC971\bin\Debug\net9.0-maccatalyst\maccatalyst-x64\Plugin.LocalNotification.dll
