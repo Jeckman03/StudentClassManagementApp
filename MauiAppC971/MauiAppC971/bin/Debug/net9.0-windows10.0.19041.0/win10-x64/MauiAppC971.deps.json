@@ -9,6 +9,7 @@
     ".NETCoreApp,Version=v9.0/win10-x64": {
       "MauiAppC971/1.0": {
         "dependencies": {
+          "CommunityToolkit.Maui": "9.0.1",
           "Microsoft.Extensions.Logging.Debug": "9.0.0",
           "Microsoft.Maui.Controls": "9.0.82",
           "Plugin.LocalNotification": "12.0.2",
@@ -33,6 +34,32 @@
           "WinRT.Runtime.dll": {
             "assemblyVersion": "2.2.0.0",
             "fileVersion": "2.2.0.48161"
+          }
+        }
+      },
+      "CommunityToolkit.Maui/9.0.1": {
+        "dependencies": {
+          "CommunityToolkit.Maui.Core": "9.0.1",
+          "Microsoft.Maui.Controls": "9.0.82",
+          "Microsoft.Maui.Controls.Compatibility": "8.0.14"
+        },
+        "runtime": {
+          "lib/net8.0-windows10.0.19041/CommunityToolkit.Maui.dll": {
+            "assemblyVersion": "1.0.0.0",
+            "fileVersion": "1.0.0.0"
+          }
+        }
+      },
+      "CommunityToolkit.Maui.Core/9.0.1": {
+        "dependencies": {
+          "Microsoft.Maui.Core": "9.0.82",
+          "Microsoft.Maui.Essentials": "9.0.82",
+          "System.Speech": "8.0.0"
+        },
+        "runtime": {
+          "lib/net8.0-windows10.0.19041/CommunityToolkit.Maui.Core.dll": {
+            "assemblyVersion": "1.0.0.0",
+            "fileVersion": "1.0.0.0"
           }
         }
       },
@@ -171,6 +198,20 @@
         "dependencies": {
           "Microsoft.Maui.Controls.Core": "9.0.82",
           "Microsoft.Maui.Controls.Xaml": "9.0.82"
+        }
+      },
+      "Microsoft.Maui.Controls.Compatibility/8.0.14": {
+        "dependencies": {
+          "Microsoft.Extensions.Configuration": "9.0.5",
+          "Microsoft.Extensions.Logging.Abstractions": "9.0.5",
+          "Microsoft.Maui.Controls.Core": "9.0.82",
+          "Microsoft.Maui.Controls.Xaml": "9.0.82"
+        },
+        "runtime": {
+          "lib/net8.0-windows10.0.19041/Microsoft.Maui.Controls.Compatibility.dll": {
+            "assemblyVersion": "1.0.0.0",
+            "fileVersion": "8.0.10.4"
+          }
         }
       },
       "Microsoft.Maui.Controls.Core/9.0.82": {
@@ -600,6 +641,14 @@
         }
       },
       "System.Security.Principal.Windows/4.7.0": {},
+      "System.Speech/8.0.0": {
+        "runtime": {
+          "runtimes/win/lib/net8.0/System.Speech.dll": {
+            "assemblyVersion": "8.0.0.0",
+            "fileVersion": "8.0.23.53103"
+          }
+        }
+      },
       "System.ValueTuple/4.5.0": {},
       "Microsoft.Maui.Controls.HotReload.Forms/17.0.0.0": {
         "runtime": {
@@ -653,6 +702,20 @@
       "type": "runtimepack",
       "serviceable": false,
       "sha512": ""
+    },
+    "CommunityToolkit.Maui/9.0.1": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-w9+Lt5grGljPQ9tHQF6GAbmsCQtFj7H9NbduOx2nHSFKUAnuy+D7iSDqS3ds/uVCjsylw2x+FXroG3R1tTB2CQ==",
+      "path": "communitytoolkit.maui/9.0.1",
+      "hashPath": "communitytoolkit.maui.9.0.1.nupkg.sha512"
+    },
+    "CommunityToolkit.Maui.Core/9.0.1": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-0lBnt0cWGXONKAc26E31rsSm0lCD6JSwDB1AngEYEly4Oybv6KrxmVTx3irpuaMNXJKnhbf4xSgG2ObGf4vw6g==",
+      "path": "communitytoolkit.maui.core/9.0.1",
+      "hashPath": "communitytoolkit.maui.core.9.0.1.nupkg.sha512"
     },
     "Microsoft.Extensions.Configuration/9.0.5": {
       "type": "package",
@@ -744,6 +807,13 @@
       "sha512": "sha512-6AcZJM3Ra6XKUb7fylipcOgANPdVgP3sVx25RFkAdBMwOj0zg15nMpoDqXLtm1rmB5s2Nm0DCV5+mx046VFlcQ==",
       "path": "microsoft.maui.controls.build.tasks/9.0.82",
       "hashPath": "microsoft.maui.controls.build.tasks.9.0.82.nupkg.sha512"
+    },
+    "Microsoft.Maui.Controls.Compatibility/8.0.14": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-XeDdpsxQHhwbAlT8W5R6QBNpRa8Z31nqE/IXuchYW/Q4a6O+OlZS01LxdhhcLvWy2qGnx2hRIYvojdFTpAvnfA==",
+      "path": "microsoft.maui.controls.compatibility/8.0.14",
+      "hashPath": "microsoft.maui.controls.compatibility.8.0.14.nupkg.sha512"
     },
     "Microsoft.Maui.Controls.Core/9.0.82": {
       "type": "package",
@@ -919,6 +989,13 @@
       "sha512": "sha512-ojD0PX0XhneCsUbAZVKdb7h/70vyYMDYs85lwEI+LngEONe/17A0cFaRFqZU+sOEidcVswYWikYOQ9PPfjlbtQ==",
       "path": "system.security.principal.windows/4.7.0",
       "hashPath": "system.security.principal.windows.4.7.0.nupkg.sha512"
+    },
+    "System.Speech/8.0.0": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-CNuiA6vb95Oe5PRjClZEBiaju31vwB8OIeCgeSBXyZL6+MS4RVVB2X/C11z0xCkooHE3Vy91nM2z76emIzR+sg==",
+      "path": "system.speech/8.0.0",
+      "hashPath": "system.speech.8.0.0.nupkg.sha512"
     },
     "System.ValueTuple/4.5.0": {
       "type": "package",

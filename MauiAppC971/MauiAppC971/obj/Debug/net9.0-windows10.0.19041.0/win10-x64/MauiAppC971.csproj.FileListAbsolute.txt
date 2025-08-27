@@ -535,3 +535,7 @@ C:\Users\netsp\source\repos\C971 Repository\MauiAppC971\MauiAppC971\bin\Debug\ne
 C:\Users\netsp\source\repos\C971 Repository\MauiAppC971\MauiAppC971\bin\Debug\net9.0-windows10.0.19041.0\win10-x64\Microsoft.Win32.SystemEvents.dll
 C:\Users\netsp\source\repos\C971 Repository\MauiAppC971\MauiAppC971\bin\Debug\net9.0-windows10.0.19041.0\win10-x64\Plugin.LocalNotification.dll
 C:\Users\netsp\source\repos\C971 Repository\MauiAppC971\MauiAppC971\bin\Debug\net9.0-windows10.0.19041.0\win10-x64\System.Drawing.Common.dll
+C:\Users\netsp\source\repos\C971 Repository\MauiAppC971\MauiAppC971\bin\Debug\net9.0-windows10.0.19041.0\win10-x64\CommunityToolkit.Maui.dll
+C:\Users\netsp\source\repos\C971 Repository\MauiAppC971\MauiAppC971\bin\Debug\net9.0-windows10.0.19041.0\win10-x64\CommunityToolkit.Maui.Core.dll
+C:\Users\netsp\source\repos\C971 Repository\MauiAppC971\MauiAppC971\bin\Debug\net9.0-windows10.0.19041.0\win10-x64\Microsoft.Maui.Controls.Compatibility.dll
+C:\Users\netsp\source\repos\C971 Repository\MauiAppC971\MauiAppC971\bin\Debug\net9.0-windows10.0.19041.0\win10-x64\System.Speech.dll
