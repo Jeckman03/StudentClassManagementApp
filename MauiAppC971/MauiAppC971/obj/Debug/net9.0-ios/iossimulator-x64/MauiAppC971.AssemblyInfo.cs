@@ -14,7 +14,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("MauiAppC971")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0+5407086bc8154ab4c7b3a95b9ebfb8c71dd73399")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0+f18afc544d71c056e6efb738d41f73c7dbb85e0e")]
 [assembly: System.Reflection.AssemblyProductAttribute("MauiAppC971")]
 [assembly: System.Reflection.AssemblyTitleAttribute("MauiAppC971")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]

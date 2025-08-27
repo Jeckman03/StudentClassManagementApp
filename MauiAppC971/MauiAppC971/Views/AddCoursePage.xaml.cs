@@ -44,31 +44,47 @@ public partial class AddCoursePage : ContentPage
 
     private async void Add_Course_Button_Clicked(object sender, EventArgs e)
     {
-        try
+        bool limitCheck = await MaxCourseLimit();
+        if (limitCheck)
         {
-            // Load Instructor, Objective, and Performance 
-            if (await PopulateInstructor() == false)
-                return;
-            else if (await PopulatePerformanceAsses() == false)
-                return;
-            else if (await PopulateObjectiveAsses() == false)
-                return;
-            else if (await PopulateCourse() == false)
-                return;
-            else
+            try
             {
-                await DisplayAlert("Success", "Course added successfully.", "OK");
+                // Load Instructor, Objective, and Performance 
+                if (await PopulateInstructor() == false)
+                    return;
+                else if (await PopulatePerformanceAsses() == false)
+                    return;
+                else if (await PopulateObjectiveAsses() == false)
+                    return;
+                else if (await PopulateCourse() == false)
+                    return;
+                else
+                {
+                    await DisplayAlert("Success", "Course added successfully.", "OK");
 
-                // Navigate back to the previous page
-                await Navigation.PopAsync();
+                    // Navigate back to the previous page
+                    await Navigation.PopAsync();
+                }
+
             }
+            catch (Exception ex)
+            {
+                Debug.WriteLine($"Error adding course: {ex.Message}");
+                throw;
+            }
+        }
+    }
 
-        }
-        catch (Exception ex)
+    private async Task<bool> MaxCourseLimit()
+    {
+        var courses = await CourseDatabase.GetItemsAsync();
+        int courseCount = courses.Count(c => c.TermId == Term.Id);
+        if (courseCount >= 6)
         {
-            Debug.WriteLine($"Error adding course: {ex.Message}");
-            throw;
+            await DisplayAlert("Error", "You have reached the maximum number of courses for this term (6).", "OK");
+            return false;
         }
+        return true;
     }
 
     private async Task<bool> PopulateCourse()

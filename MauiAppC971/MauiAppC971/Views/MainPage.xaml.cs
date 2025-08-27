@@ -52,7 +52,7 @@ public partial class MainPage : ContentPage
                     {
                         NotificationId = course.Id,
                         Title = "Course Reminder",
-                        Description = course.CourseStartDate == DateTime.Today.AddDays(1)
+                        Description = course.CourseStartDate == DateTime.Today
                         ? $"The course '{course.CourseName}' starts soon."
                         : $"The course '{course.CourseName}' ends soon.",
                         ReturningData = course.CourseName,
