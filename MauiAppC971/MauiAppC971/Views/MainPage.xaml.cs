@@ -13,6 +13,8 @@ public partial class MainPage : ContentPage
     private IDatabase<CourseModel> CourseDatabase { get; set; }
     private IDatabase<PerformanceAssesModel> PerformanceDatabase { get; set; }
     private IDatabase<ObjectiveAssesModel> ObjectiveDatabase { get; set; }
+    private IDatabase<InstructorModel> InstrutorDatabase { get; set; }
+
     private const string NotificationShownKey = "NotificationShown";
 
     public static TermModel SelectedTerm { get; set; } = new TermModel();
@@ -27,12 +29,63 @@ public partial class MainPage : ContentPage
         CourseDatabase = new DatabaseService<CourseModel>();
         PerformanceDatabase = new DatabaseService<PerformanceAssesModel>();
         ObjectiveDatabase = new DatabaseService<ObjectiveAssesModel>();
+        InstrutorDatabase = new DatabaseService<InstructorModel>();
 
         CheckAndShowCourseNotifications();
         CheckAndShowPerformanceAssesmentNotifications();
         CheckAndShowObjectiveAssesmentNotifications();
 
         this.BindingContext = this;
+    }
+
+    private async Task AddDummyCode()
+    {
+        var term = new TermModel
+        {
+            Title = "Term 1",
+            TermStartDate = DateTime.Now,
+            TermEndDate = DateTime.Now.AddMonths(4)
+        };
+
+        var performance = new PerformanceAssesModel
+        {
+            PerformanceName = "Performance 1",
+            PerformanceStartDate = DateTime.Today,
+            PerformanceEndDate = DateTime.Today.AddMonths(1)
+        };
+
+        var objective = new ObjectiveAssesModel
+        {
+            ObjectiveName = "Objective 1",
+            ObjectiveStartDate = DateTime.Today,
+            ObjectiveEndDate = DateTime.Today.AddMonths(1)
+        };
+
+        var instructor = new InstructorModel
+        {
+            InstructorName = "Anika Patel",
+            InstructorPhone = "555-123-4567",
+            InstructorEmail = "anika.patel@strimeuniversity.edu"
+        };
+
+        var course = new CourseModel
+        {
+            CourseName = "Course 1",
+            CourseStartDate = DateTime.Today,
+            CourseEndDate = DateTime.Today.AddMonths(2),
+            CourseStatus = "In Progress",
+            TermId = term.Id,
+            InstructorId = instructor.Id,
+            PAId = performance.Id,
+            OAId = objective.Id,
+        };
+
+        await Database.AddAsync(term);
+        await CourseDatabase.AddAsync(course);
+        await PerformanceDatabase.AddAsync(performance);
+        await ObjectiveDatabase.AddAsync(objective);
+        await InstrutorDatabase.AddAsync(instructor);
+
     }
 
     private async void CheckAndShowCourseNotifications()
@@ -161,6 +214,7 @@ public partial class MainPage : ContentPage
     protected override async void OnAppearing()
     {
         base.OnAppearing();
+        await AddDummyCode();
         await LoadTermsAsync();
     }
 
