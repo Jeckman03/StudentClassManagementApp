@@ -1,0 +1,69 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<ContentPage xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             x:Class="MauiAppC971.Views.AddTermPage"
+             Title="AddTermPage">
+    
+    <Grid RowDefinitions="Auto, *">
+        <Border Grid.Row="0" 
+                StrokeThickness="0" 
+                BackgroundColor="LightGray" 
+                Margin="35"
+                Padding="0,0,0,40">
+            
+            <Border.StrokeShape>
+                <RoundRectangle CornerRadius="10"/>
+            </Border.StrokeShape>
+            
+            <VerticalStackLayout HorizontalOptions="Center">
+
+                <Label Text="Term Details"
+                        VerticalOptions="Center" 
+                        HorizontalOptions="Center"
+                        Padding="20"
+                        FontSize="Large"/>
+
+                <Grid RowDefinitions="*, *, *"
+                        ColumnDefinitions="*, *">
+
+                    <Label Grid.Row="0"
+                            Grid.Column="0"
+                            Text="Name"
+                            VerticalOptions="Center"/>
+                    <Entry Grid.Row="0"
+                            Grid.Column="1"
+                            Placeholder="Term Name"
+                            PlaceholderColor="White"
+                            MaximumWidthRequest="300"
+                            x:Name="TermName"
+                            Text="{Binding TermName}"/>
+
+                    <Label Grid.Row="1"
+                            Grid.Column="0"
+                            Text="Start Date"
+                            VerticalOptions="Center"/>
+                    <DatePicker Grid.Row="1"
+                                Grid.Column="1"
+                                x:Name="StartDate"
+                                Date="{Binding StartDate}"/>
+
+                    <Label Grid.Row="2"
+                            Grid.Column="0"
+                            Text="End Date"
+                            VerticalOptions="Center"/>
+                    <DatePicker Grid.Row="2"
+                                Grid.Column="1"
+                                x:Name="EndDate"
+                                Date="{Binding EndDate}"/>
+                </Grid>
+            </VerticalStackLayout>
+        </Border>
+        <Button Grid.Row="1" 
+                Text="Add Term"
+                Margin="10"
+                WidthRequest="100"
+                HeightRequest="50"
+                VerticalOptions="Start"
+                Clicked="Add_Term_Button_Clicked"/>
+    </Grid>
+</ContentPage>

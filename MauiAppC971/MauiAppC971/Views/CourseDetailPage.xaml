@@ -1,0 +1,147 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<ContentPage xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             x:Class="MauiAppC971.Views.CourseDetailPage"
+             Title="Course Detail Page">
+
+    <VerticalStackLayout Spacing="10" Margin="20">
+        <Frame>
+            <Grid>
+                <Grid.RowDefinitions>
+                    <RowDefinition Height="Auto"/>
+                    <RowDefinition Height="*"/>
+                </Grid.RowDefinitions>
+                <Grid.ColumnDefinitions>
+                    <ColumnDefinition Width="Auto"/>
+                    <ColumnDefinition Width="Auto"/>
+                    <ColumnDefinition Width="Auto"/>
+                </Grid.ColumnDefinitions>
+                <Label Grid.Row="0"
+                        Grid.Column="0"
+                        Grid.ColumnSpan="3"
+                       FontAttributes="Bold"
+                       FontSize="Title"
+                        Text="{Binding Course.CourseName}"/>
+                <Label Grid.Row="1"
+                        Grid.Column="0"
+                        Text="{Binding Course.CourseStartDate, StringFormat='{0:MM/dd/yyyy}'}"
+                        x:Name="StartDate"/>
+                <Label Grid.Row="1"
+                        Grid.Column="1"
+                        Text=" - "/>
+                <Label Grid.Row="1"
+                        Grid.Column="2"
+                        Text="{Binding Course.CourseEndDate, StringFormat='{0:MM/dd/yyyy}'}"
+                        x:Name="EndDate"/>
+            </Grid>
+        </Frame>
+
+        <Frame>
+            <Grid>
+                <Grid.RowDefinitions>
+                    <RowDefinition Height="Auto"/>
+                    <RowDefinition Height="Auto"/>
+                    <RowDefinition Height="Auto"/>
+                    <RowDefinition Height="Auto"/>
+                </Grid.RowDefinitions>
+                <Label Grid.Row="0"
+                       FontAttributes="Bold"
+                       FontSize="Title"
+                        Text="Instructor"/>
+                <Label Grid.Row="1"
+                        Text="{Binding SelectedInstructor.InstructorName}"
+                        x:Name="Name"/>
+                <Label Grid.Row="2"
+                        Text="{Binding SelectedInstructor.InstructorPhone}"
+                        x:Name="PhoneNumber"/>
+                <Label Grid.Row="3"
+                        Text="{Binding SelectedInstructor.InstructorEmail}"
+                        x:Name="Email"/>
+            </Grid>
+        </Frame>
+
+        <Frame>
+            <Grid>
+                <Grid.RowDefinitions>
+                    <RowDefinition Height="Auto"/>
+                    <RowDefinition Height="Auto"/>
+                    <RowDefinition Height="Auto"/>
+                    <RowDefinition Height="Auto"/>
+                    <RowDefinition Height="Auto"/>
+                    <RowDefinition Height="Auto"/>
+                    <RowDefinition Height="Auto"/>
+                    <RowDefinition Height="*"/>
+                </Grid.RowDefinitions>
+                <Label Grid.Row="0"
+                        Text="Assessments"
+                        FontSize="Title"
+                       FontAttributes="Bold"
+                        x:Name="Assessments"/>
+                <Label Grid.Row="1"
+                        Text="Performance Assessment"
+                       FontAttributes="Bold"
+                       Margin="0,10,0,0"
+                        x:Name="PA"/>
+                <Label Grid.Row="2"
+                        Text="{Binding SelectedPerformance.PerformanceName}"
+                        x:Name="PAName"/>
+                <HorizontalStackLayout Grid.Row="3">
+                    <Label Text="{Binding SelectedPerformance.PerformanceStartDate, StringFormat='{0:MM/dd/yyyy}'}"
+                           FontSize="Micro"/>
+                    <Label Text=" - "
+                           FontSize="Micro"/>
+                    <Label Text="{Binding SelectedPerformance.PerformanceEndDate, StringFormat='{0:MM/dd/yyyy}'}"
+                           FontSize="Micro"/>
+                </HorizontalStackLayout>
+                <Label Grid.Row="4"
+                        Text="Objective Assesment"
+                       FontAttributes="Bold"
+                        x:Name="OA"
+                       Margin="0,10,0,0"/>
+                <Label Grid.Row="5"
+                        Text="{Binding SelectedObjective.ObjectiveName}"
+                        x:Name="OAName"/>
+                <HorizontalStackLayout Grid.Row="6">
+                    <Label Text="{Binding SelectedObjective.ObjectiveStartDate, StringFormat='{0:MM/dd/yyyy}'}"
+                           FontSize="Micro"/>
+                    <Label Text=" - "
+                           FontSize="Micro"/>
+                    <Label Text="{Binding SelectedObjective.ObjectiveEndDate, StringFormat='{0:MM/dd/yyyy}'}"
+                           FontSize="Micro"/>
+                </HorizontalStackLayout>
+            </Grid>
+        </Frame>
+
+        <Frame>
+            <Grid>
+                <Grid.RowDefinitions>
+                    <RowDefinition Height="Auto"/>
+                    <RowDefinition Height="*"/>
+                </Grid.RowDefinitions>
+                <Grid.ColumnDefinitions>
+                    <ColumnDefinition Width="Auto"/>
+                    <ColumnDefinition Width="*"/>
+                </Grid.ColumnDefinitions>
+                <Label Grid.Row="0"
+                        Grid.Column="0"
+                        Text="Notes"
+                        FontSize="Title"
+                       FontAttributes="Bold"
+                        HorizontalOptions="Start"/>
+                <Button Grid.Row="0"
+                        Grid.Column="1"
+                        HorizontalOptions="End"
+                        ImageSource="share.png"
+                        WidthRequest="15"
+                        HeightRequest="15"
+                        BackgroundColor="Beige"
+                        Clicked="Share_Button_Clicked"/>
+                <Label Grid.Column="0"
+                        Grid.ColumnSpan="2"
+                        Grid.Row="1"
+                        Text="{Binding Course.Notes}"
+                        HeightRequest="100"/>
+            </Grid>
+        </Frame>
+    </VerticalStackLayout>
+</ContentPage>

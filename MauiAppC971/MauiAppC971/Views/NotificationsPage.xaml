@@ -1,0 +1,90 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<ContentPage xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             x:Class="MauiAppC971.Views.NotificationsPage"
+             Title="Notifications Page">
+    <ScrollView>
+    <VerticalStackLayout>
+        <CollectionView ItemsSource="{Binding Courses}">
+            <CollectionView.ItemTemplate>
+                <DataTemplate>
+                    <Frame Margin="10" Padding="10" BorderColor="LightGray" CornerRadius="5">
+                        <StackLayout>
+                            <Label Text="{Binding CourseName}" 
+                                   FontAttributes="Bold" 
+                                   FontSize="Medium"/>
+                            <Label Text="{Binding Message}" 
+                                   FontSize="Small"/>
+                            <HorizontalStackLayout>
+                                <Label Text="{Binding CourseStartDate, StringFormat='{0:MM/dd/yyyy}'}" 
+                                       FontSize="Micro" 
+                                       HorizontalOptions="End"/>
+                                <Label Text=" - " 
+                                       FontSize="Micro" 
+                                       HorizontalTextAlignment="Center"/>
+                                <Label Text="{Binding CourseEndDate, StringFormat='{0:MM/dd/yyyy}'}" 
+                                       FontSize="Micro" 
+                                       HorizontalOptions="End"/>
+                            </HorizontalStackLayout>
+                        </StackLayout>
+                    </Frame>
+                </DataTemplate>
+            </CollectionView.ItemTemplate>
+        </CollectionView>
+
+        <CollectionView ItemsSource="{Binding Performances}">
+            <CollectionView.ItemTemplate>
+                <DataTemplate>
+                    <Frame Margin="10" Padding="10" BorderColor="LightGray" CornerRadius="5">
+                        <StackLayout>
+                            <Label Text="{Binding PerformanceName}" 
+                           FontAttributes="Bold" 
+                           FontSize="Medium"/>
+                            <Label Text="{Binding Message}" 
+                           FontSize="Small"/>
+                            <HorizontalStackLayout>
+                                <Label Text="{Binding PerformanceStartDate, StringFormat='{0:MM/dd/yyyy}'}" 
+                               FontSize="Micro" 
+                               HorizontalOptions="End"/>
+                                <Label Text=" - " 
+                               FontSize="Micro" 
+                               HorizontalTextAlignment="Center"/>
+                                <Label Text="{Binding PerformanceEndDate, StringFormat='{0:MM/dd/yyyy}'}" 
+                               FontSize="Micro" 
+                               HorizontalOptions="End"/>
+                            </HorizontalStackLayout>
+                        </StackLayout>
+                    </Frame>
+                </DataTemplate>
+            </CollectionView.ItemTemplate>
+        </CollectionView>
+
+        <CollectionView ItemsSource="{Binding Objectives}">
+            <CollectionView.ItemTemplate>
+                <DataTemplate>
+                    <Frame Margin="10" Padding="10" BorderColor="LightGray" CornerRadius="5">
+                        <StackLayout>
+                            <Label Text="{Binding ObjectiveName}" 
+                           FontAttributes="Bold" 
+                           FontSize="Medium"/>
+                            <Label Text="{Binding Message}" 
+                           FontSize="Small"/>
+                            <HorizontalStackLayout>
+                                <Label Text="{Binding ObjectiveStartDate, StringFormat='{0:MM/dd/yyyy}'}" 
+                               FontSize="Micro" 
+                               HorizontalOptions="End"/>
+                                <Label Text=" - " 
+                               FontSize="Micro" 
+                               HorizontalTextAlignment="Center"/>
+                                <Label Text="{Binding ObjectiveEndDate, StringFormat='{0:MM/dd/yyyy}'}" 
+                               FontSize="Micro" 
+                               HorizontalOptions="End"/>
+                            </HorizontalStackLayout>
+                        </StackLayout>
+                    </Frame>
+                </DataTemplate>
+            </CollectionView.ItemTemplate>
+        </CollectionView>
+    </VerticalStackLayout>
+    </ScrollView>
+</ContentPage>
